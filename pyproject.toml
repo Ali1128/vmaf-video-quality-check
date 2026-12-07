@@ -1,0 +1,24 @@
+[project]
+name = "vqcheck"
+version = "0.3.0"
+description = "Compare a video transcode against its source and list the ranges worth a human look"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Ali Aslam" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+vqcheck = "vqcheck.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["vqcheck"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
